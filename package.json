@@ -1,6 +1,6 @@
 {
 	"name": "@mailflare/plugin-app-calendar",
-	"version": "1.0.2",
+	"version": "1.0.4",
 	"private": true,
 	"type": "module",
 	"exports": {
@@ -45,7 +45,7 @@
 		},
 		"sdk": "^1.0.0",
 		"isolated": true,
-		"repository": "justhober/coworkinc-app-calendar"
+		"repository": "mytaxsupportdev/coworkinc-app-calendar"
 	},
 	"dependencies": {
 		"@mailflare/plugin-sdk": "*"
